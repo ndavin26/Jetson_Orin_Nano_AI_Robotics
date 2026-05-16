@@ -1,0 +1,27 @@
+jetson_ai_nav_robot:
+  ros__parameters:
+    camera_index: 0
+    camera_width: 1280
+    camera_height: 720
+    camera_fps: 30
+    model_path: "models/yolov8n.onnx"
+    class_names_path: ""
+    confidence_threshold: 0.45
+    nms_threshold: 0.45
+    target_class: "person"
+    image_center_deadband_px: 35
+    desired_bbox_height_ratio: 0.38
+    max_linear_velocity: 0.45
+    max_angular_velocity: 1.20
+    kp_distance: 0.90
+    kp_heading: 0.0045
+    velocity_slew_rate: 0.08
+    angular_slew_rate: 0.18
+    target_timeout_sec: 0.60
+    serial_port: "/dev/ttyUSB0"
+    serial_baud: 115200
+    wheel_base_m: 0.185
+    wheel_radius_m: 0.0325
+    command_rate_hz: 30
+    safety_stop_timeout_sec: 0.50
+    log_path: "robot_runtime_log.csv"
